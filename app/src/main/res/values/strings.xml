@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಮನೆ-ಕೆಲಸ</string>
+    <string name="login_title">ಮನೆ-ಕೆಲಸ ಪ್ರವೇಶ</string>
+    <string name="login_subtitle">ನಿಮ್ಮ ಖಾತೆಗೆ ಬಳಕೆದಾರ ಹೆಸರು ಅಥವಾ ಫೋನ್ ಸಂಖ್ಯೆಯಿಂದ ಪ್ರವೇಶಿಸಿ</string>
+    <string name="username_or_phone">ಬಳಕೆದಾರ ಹೆಸರು ಅಥವಾ ಫೋನ್ ಸಂಖ್ಯೆ</string>
+    <string name="password">ಪಾಸ್ವರ್ಡ್</string>
+    <string name="login_button">ಲಾಗಿನ್</string>
+    <string name="create_account">ಹೊಸ ಖಾತೆ ಮಾಡಿ</string>
+    <string name="register_title">ಹೊಸ ಖಾತೆ</string>
+    <string name="register_subtitle">ಮನೆ-ಕೆಲಸ ಬಳಸಲು ನಿಮ್ಮ ವಿವರಗಳನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="full_name">ಪೂರ್ಣ ಹೆಸರು</string>
+    <string name="phone_number">ಫೋನ್ ಸಂಖ್ಯೆ</string>
+    <string name="register_button">ಖಾತೆ ರಚಿಸಿ</string>
+    <string name="back_to_login">ಲಾಗಿನ್ ಪುಟಕ್ಕೆ ಹಿಂದಿರುಗಿ</string>
+    <string name="name_required">ಪೂರ್ಣ ಹೆಸರು ಬೇಕು</string>
+    <string name="phone_required">ಸರಿಯಾದ ಫೋನ್ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ</string>
+    <string name="registration_success">ಖಾತೆ ರಚಿಸಲಾಗಿದೆ</string>
+    <string name="username_required">ಬಳಕೆದಾರ ಹೆಸರು ಅಥವಾ ಫೋನ್ ಸಂಖ್ಯೆ ಬೇಕು</string>
+    <string name="password_required">ಪಾಸ್ವರ್ಡ್ ಬೇಕು</string>
+    <string name="password_short">ಪಾಸ್ವರ್ಡ್ ಕನಿಷ್ಠ 4 ಅಕ್ಷರಗಳಿರಲಿ</string>
+    <string name="password_rules">ಪಾಸ್ವರ್ಡ್‌ನಲ್ಲಿ ಅಕ್ಷರ, ಸಂಖ್ಯೆ ಮತ್ತು ವಿಶೇಷ ಚಿಹ್ನೆ ಇರಬೇಕು</string>
+    <string name="home_title">ಮನೆ-ಕೆಲಸ</string>
+    <string name="home_subtitle">ನಿಮ್ಮ ಹತ್ತಿರದ ದಿನಗೂಲಿ ಸಹಾಯಕರ ಪಟ್ಟಿ</string>
+    <string name="worker_profile_title">ನನ್ನ ಕೆಲಸಗಾರ ಪ್ರೊಫೈಲ್</string>
+    <string name="worker_profile_hint">ಇಂದು ಕೆಲಸಕ್ಕೆ ಸಿದ್ಧರಿದ್ದರೆ ಸ್ವಿಚ್ ಆನ್ ಮಾಡಿ.</string>
+    <string name="available_today">ಇಂದು ಲಭ್ಯ</string>
+    <string name="not_available_today">ಇಂದು ಲಭ್ಯವಿಲ್ಲ</string>
+    <string name="filter_area">ಪ್ರದೇಶ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="only_available">ಲಭ್ಯವಿರುವವರನ್ನು ಮಾತ್ರ ತೋರಿಸಿ</string>
+    <string name="call_worker">ಕರೆಮಾಡಿ</string>
+    <string name="send_location">ಸ್ಥಳ ಕಳುಹಿಸಿ</string>
+    <string name="share_location_title">ಸ್ಥಳ ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="location_message">%1$s ಅವರೇ, ಕೆಲಸದ ಸ್ಥಳ ಇಲ್ಲಿದೆ: %2$s</string>
+    <string name="location_only_available">ಕೆಲಸಗಾರ ಲಭ್ಯವಿದ್ದಾಗ ಮಾತ್ರ ಸ್ಥಳ ಕಳುಹಿಸಬಹುದು.</string>
+    <string name="thumbs_up">ಮೆಚ್ಚುಗೆ</string>
+    <string name="daily_rate">ದಿನದ ದರ</string>
+    <string name="rating">ಮೆಚ್ಚುಗೆಗಳು</string>
+    <string name="workers_found">ಕೆಲಸಗಾರರು: %1$d</string>
+    <string name="no_workers">ಈ ಪ್ರದೇಶದಲ್ಲಿ ಲಭ್ಯವಿರುವ ಕೆಲಸಗಾರರು ಇಲ್ಲ.</string>
+    <string name="status_synced">ಸ್ಥಿತಿ ತಕ್ಷಣ ನವೀಕರಿಸಲಾಗಿದೆ</string>
+    <string name="call_unavailable">ಈ ಸಾಧನದಲ್ಲಿ ಕರೆ ಅಪ್ಲಿಕೇಶನ್ ಲಭ್ಯವಿಲ್ಲ.</string>
+    <string name="photo_description">ಕೆಲಸಗಾರರ ಚಿತ್ರ</string>
+</resources>
